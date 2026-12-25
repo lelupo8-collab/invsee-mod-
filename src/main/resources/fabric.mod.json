@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "invseehotkey",
+  "version": "1.0.0",
+  "name": "Invsee Hotkey",
+  "environment": "client",
+  "entrypoints": { "client": ["de.beispiel.invseehotkey.InvseeHotkeyClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
